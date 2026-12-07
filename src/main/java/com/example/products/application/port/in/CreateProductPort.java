@@ -1,7 +1,8 @@
 package com.example.products.application.port.in;
 
 import com.example.products.domain.Product;
+import reactor.core.publisher.Mono;
 
 public interface CreateProductPort {
-    Product execute(Product product);
+    Mono<Product> execute(Product product);
 }
