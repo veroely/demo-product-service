@@ -6,7 +6,6 @@ import com.example.products.application.port.out.ProductRepository;
 import org.springframework.stereotype.Service;
 import reactor.core.publisher.*;
 
-@Service
 public class ProductService implements ProductUseCase {
     private final ProductRepository repository;
 
