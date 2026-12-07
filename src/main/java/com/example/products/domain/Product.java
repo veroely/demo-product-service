@@ -10,7 +10,7 @@ public record Product(
         int stock,
         boolean status) {
     public Product {
-        if (price == null || price.signum() < 0) {
+        if (price == null || price.signum() <= 0) {
             throw new IllegalArgumentException(
                     "El precio debe ser válido"
             );
